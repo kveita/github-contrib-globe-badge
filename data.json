@@ -1,8 +1,8 @@
 {
   "user": "kveita",
-  "generatedAt": "2026-12-08T09:46:41.496Z",
-  "totalCommits": 429,
-  "totalPullRequests": 22,
+  "generatedAt": "2026-12-09T09:34:43.032Z",
+  "totalCommits": 430,
+  "totalPullRequests": 23,
   "markers": [
     {
       "countryCode": "NO",
@@ -10,8 +10,8 @@
         59.9685301,
         10.4690248
       ],
-      "commits": 419,
-      "pullRequests": 13,
+      "commits": 420,
+      "pullRequests": 14,
       "owners": [
         "turbolego"
       ],
@@ -31,6 +31,10 @@
         {
           "name": "HarryHandel",
           "url": "https://github.com/turbolego/HarryHandel"
+        },
+        {
+          "name": "HoloLensEmulatorPatch",
+          "url": "https://github.com/turbolego/HoloLensEmulatorPatch"
         },
         {
           "name": "HololensAirplaneViewer",

@@ -1,8 +1,8 @@
 {
   "user": "kveita",
-  "generatedAt": "2026-12-31T04:59:29.447Z",
-  "totalCommits": 560,
-  "totalPullRequests": 23,
+  "generatedAt": "2027-01-01T05:19:09.977Z",
+  "totalCommits": 587,
+  "totalPullRequests": 24,
   "markers": [
     {
       "countryCode": "NO",
@@ -10,8 +10,8 @@
         59.9685301,
         10.4690248
       ],
-      "commits": 550,
-      "pullRequests": 14,
+      "commits": 577,
+      "pullRequests": 15,
       "owners": [
         "turbolego"
       ],
@@ -39,6 +39,10 @@
         {
           "name": "HololensAirplaneViewer",
           "url": "https://github.com/turbolego/HololensAirplaneViewer"
+        },
+        {
+          "name": "HololensGo",
+          "url": "https://github.com/turbolego/HololensGo"
         },
         {
           "name": "HololensIKEA",
